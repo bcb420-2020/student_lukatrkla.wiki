@@ -16,8 +16,13 @@ __TOC__
 <!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
 ==Plagiarism & Academic Integrity==
 ;Objectives
-:To download and install [https://www.docker.com/products/docker-desktop docker]
-:To create a new image and container from the given bcb420 Dockerfile
+*Read Unit 1 (Bioinfo Prep) Part 5 (Plagiarism & Academic Integrity)
+*Complete the Above Part's Task (Unit Task #4)
+**Read [https://www.academicintegrity.utoronto.ca/smart-strategies/ Smart Strategies], [http://advice.writing.utoronto.ca/using-sources/how-not-to-plagiarize/ How Not to Plagiarize], [http://advice.writing.utoronto.ca/using-sources/paraphrase/ Paraphrasing & Summarizing], and [http://advice.writing.utoronto.ca/using-sources/documentation/ Standard Documentation Formats]
+**Produce a model of the following 3 types of references:
+*** "a procedure in the methods section of a journal article, as you would cite it in a technical report";
+*** "a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code";
+*** "some contents from a classmate’s journal that you incorporate into your own journal."
 ==Progress==
 ==Conclusion==
 ==Notes & References==
