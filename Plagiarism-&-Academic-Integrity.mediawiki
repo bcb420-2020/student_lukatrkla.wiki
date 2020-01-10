@@ -21,11 +21,12 @@ __TOC__
 **Read Smart Strategies<sup>[1]</sup>, How Not to Plagiarize<sup>[2]</sup>, Paraphrasing & Summarizing<sup>[3]</sup>, and Standard Documentation Formats<sup>[4]</sup>.
 ==Progress==
 *I've completing the above tasks, and fully understand University policies with interpretation and penalizing plagiarism. 
-*I've also gathered best practices to avoid plagiarism.
-*I also learned the different techniques utilized to cite different types of information.
+*In doing so, I gathered best practices to avoid plagiarism, different techniques utilized to cite different types of information.
 *It is clear from reading the above unit and part that this task was not designed to restrict our utilization of resources. Rather, the book suggests otherwise; to use whatever resource is applicable, so long as proper citation is provided.
 ==Conclusion==
 From this section I appreciate the tremendous importance for giving proper credit for information and ideas that are not my own. This extends to everything that was not "from my own head", as Boris puts it.
+;Next Steps
+:To Finish Unit 1 (Bioinfo Prep), and to work on Exploring Docker.
 ==Notes & References==
 [1] [https://www.academicintegrity.utoronto.ca/smart-strategies/ Smart Strategies]<br>
 [2] [http://advice.writing.utoronto.ca/using-sources/how-not-to-plagiarize/ How Not to Plagiarize]<br>
