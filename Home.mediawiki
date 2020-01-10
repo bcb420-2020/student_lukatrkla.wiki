@@ -7,6 +7,8 @@ __TOC__
 * '''Name''': Luka Trkla
 * '''Github Handle:''' lukatrkla
 * '''Link to course Repo:''' [[Here |https://github.com/bcb420-2020/student_lukatrkla|]]
+* '''Program & Year:''' Bioinformatics & Computational Biology Student, 4th Year
+* '''Email:''' [mailto:luka.trkla@mail.utoronto.ca luka.trkla@mail.utoronto.ca]
 
 ==Journal Entries==
 
