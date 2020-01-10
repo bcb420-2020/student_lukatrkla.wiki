@@ -6,7 +6,7 @@ __TOC__
 
 * '''Name''': Luka Trkla
 * '''Github Handle:''' lukatrkla
-* '''Link to course Repo:''' TODO1!
+* '''Link to course Repo:''' [[Here |https://github.com/bcb420-2020/student_lukatrkla|]]
 
 ==Journal Entries==
 
