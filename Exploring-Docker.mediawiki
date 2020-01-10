@@ -7,20 +7,37 @@ __TOC__
 ! Start Date
 ! Date Completed
 |-
-| ??
-| 1
+| 2 Hours
+| 1 Hour
 | 10 JAN 2020
-| ??
+| 10 JAN 2020
 |-
 |}
 <!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
 ==Exploring Docker==
 ;Objectives
-:To download and install [https://www.docker.com/products/docker-desktop docker]
-:To create a new image and container from the given bcb420 Dockerfile
+*Download & Install [https://www.docker.com/products/docker-desktop Docker]
+*Create a New Image & Container From the Given BCB420 Dockerfile
 ==Progress==
-*Downloading Docker had no issues, however in installation I had to download a 
+*I had no problem downloading Docker from the given cite<sup>[1]</sup>. However, I was unable to install docker from the provided link, due to my home PC running on operating system WINDOWS 10 HOME, and it required a PRO version.
+*This appeared to be a common issue, and in this link<sup>[2]</sup>, there was a suggestion to use this Docker Toolbox, which I used.
+*I downloaded Docker Toolbox according to their given instructions on this link<sup>[3]</sup>.
+*As I am new to Docker, I followed the general beginner's guide to docker<sup>[4]</sup>. This served as help for producing a new image and container from the given bcb420 dockerfile. This link<sup>[5]</sup> was helpful in addition to the guide, as it taught me to create a new empty Dockerfile with these 3 basic steps:
+ mkdir ~/myimages 
+ cd myimages/
+ touch Dockerfile
+*Going forward, I had no issues with Docker. I was able to make a bcb420 directory and place the bcb420 dockerfile within it, navigate to it via Kitematic (Alpha)'s powershell terminal, and run the command:
+ docker build -t bcb420 .
+which produced the image bioconductor/release_core2. Producing a container with the given image was made simple by Docker's docker run command. Everything worked fine; docker is proving to be a very useful tool!  
+
 ==Conclusion==
+Docker is properly installed for my home pc, allowing for me to proceed with the course.
+;Next Steps
+:Begin Work on Assignment 1
+
 ==Notes & References==
-
-
+[1] [https://www.docker.com/products/docker-desktop Docker Download]<br>
+[2] https://forums.docker.com/t/installing-docker-on-windows-10-home/11722<br>
+[3] https://docs.docker.com/toolbox/toolbox_install_windows/<br>
+[4] https://docker-curriculum.com/<br>
+[5] https://www.howtoforge.com/tutorial/how-to-create-docker-images-with-dockerfile/#step-create-dockerfile
