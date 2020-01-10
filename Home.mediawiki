@@ -1,0 +1,18 @@
+Luka Trkla's Page
+
+__TOC__
+
+==My info==
+
+* '''Name''': Luka Trkla
+* '''Github Handle:''' lukatrkla
+* '''Link to course Repo:''' TODO1!
+
+==Journal Entries==
+
+* TODO2! - Plagiarism
+* TODO3! - Docker
+
+==Insights==
+
+{{CC-BY}}
