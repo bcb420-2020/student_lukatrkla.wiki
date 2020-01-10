@@ -1,1 +1,25 @@
-Lorem Ipsum Ipsum Lorem
+__TOC__
+==Time-Management==
+{| class="wikitable"
+|-
+! Total Time
+! Estimated Time
+! Start Date
+! Date Completed
+|-
+| ?
+| 1 Hour
+| 10 JAN 2020
+| ?
+|-
+|}
+<!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
+==Plagiarism & Academic Integrity==
+;Objectives
+:To download and install [https://www.docker.com/products/docker-desktop docker]
+:To create a new image and container from the given bcb420 Dockerfile
+==Progress==
+==Conclusion==
+==Notes & References==
+
+
