@@ -7,10 +7,10 @@ __TOC__
 ! Start Date
 ! Date Completed
 |-
-| ?
+| In Progress
 | 1 Hour
 | 10 JAN 2020
-| ?
+| In Progress
 |-
 |}
 <!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
@@ -24,7 +24,9 @@ __TOC__
 *** "a piece of code you found in a StackOverflow article, as you would put it as a comment into computer code";
 *** "some contents from a classmate’s journal that you incorporate into your own journal."
 ==Progress==
+Currently In Progress of satisfying above objectives, come back soon!
 ==Conclusion==
+Currently In Progress of satisfying above objectives, come back soon!
 ==Notes & References==
 
 
