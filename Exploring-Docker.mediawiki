@@ -7,18 +7,19 @@ __TOC__
 ! Start Date
 ! Date Completed
 |-
-| row 1 cell 1
-| row 1 cell 2
-| row 1 cell 3
-| row 1 cell 3
+| ??
+| 1
+| 10 JAN 2020
+| ??
 |-
 |}
 <!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
-==Plagiarism & Academic Integrity==
+==Exploring Docker==
 ;Objectives
 :To download and install [https://www.docker.com/products/docker-desktop docker]
 :To create a new image and container from the given bcb420 Dockerfile
 ==Progress==
+*Downloading Docker had no issues, however in installation I had to download a 
 ==Conclusion==
 ==Notes & References==
 
