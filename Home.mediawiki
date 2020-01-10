@@ -10,7 +10,7 @@ __TOC__
 
 ==Journal Entries==
 
-* TODO2! - Plagiarism
+* '''Entry #2''' - [[ Exploring Docker | https://github.com/bcb420-2020/student_lukatrkla/wiki/lukatrkla:_Exploring_Docker]]
 * '''Entry #1''' - [[ Plagiarism & Academic Integrity | https://github.com/bcb420-2020/student_lukatrkla/wiki/lukatrkla:_Plagiarism_and_Academic_Integrity]]
 
 
