@@ -7,28 +7,47 @@ __TOC__
 ! Start Date
 ! Date Completed
 |-
-| 1 Hour
+| 2 Hours
 | 1 Hour
 | 10 JAN 2020
-| 10 JAN 2020
+| 13 JAN 2020
 |-
 |}
 <!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
 ==Plagiarism & Academic Integrity==
 ;Objectives
+*To familiarize ourselves with University & course policy on plagiarism, and to develop proper citation techniques.
+;Tasks
 *Read Unit 1 (Bioinfo Prep) Part 5 (Plagiarism & Academic Integrity)
 *Complete the Above Part's Task (Unit Task #4)
 **Read Smart Strategies<sup>[1]</sup>, How Not to Plagiarize<sup>[2]</sup>, Paraphrasing & Summarizing<sup>[3]</sup>, and Standard Documentation Formats<sup>[4]</sup>.
+**Produce a model for these three types of references:
+***The procedure within the methods section of a journal article, as would be cited in a technical report.
+***Piece of code from a StackOverflow article, as if you were to use it within your own computer code.
+***Contents from a classmate’s journal.
+
 ==Progress==
 *I've completed the above tasks, and fully understand University policies with interpretation and penalizing plagiarism. 
 *In doing so, I have gathered best practices to avoid plagiarism, and different techniques utilized to cite different types of information.
+*Here are my models for the required 3 types of references:
+**For the first model, I'd say my procedure is inspired by the tissue collection procedure in Nature, in the article "Clonally expanded CD8 T cells patrol the cerebrospinal fluid in Alzheimer’s disease". The APA citation is as follows:<br>Gate, D., Saligrama, N., Leventhal, O., Yang, A. C., Unger, M. S., Middeldorp, J., … Wyss-Coray, T. (2020). Clonally expanded CD8 T cells patrol the cerebrospinal fluid in Alzheimer’s disease. Nature, 404. doi: 10.1038/s41586-019-1895-7 
+**For the second model, the unit book states that when using code from a place like stackOverflow, I must include a link to the code, and the name of the author; this is my example, where I'd say my code is based on:
+ set.seed(1)
+ Data <- data.frame(
+    X = sample(1:10),
+    Y = sample(c("yes", "no"), 10, replace = TRUE)
+ )
+<br>was found on this link<sup>[5]</sup> and posted by Joris Meys.
+**For the third model, for example, I could say my objective is inspired by the objective of ExampleStudent's First Journal Entry, which is "Write R code to generate a random network. Explore it with Cytoscape." To cite this, I offer the URL<sup>[6]</sup> and the author, which is ExampleStudent.
 *It is clear from reading the above unit and part that this task was not designed to restrict our utilization of resources. Rather, the book suggests otherwise; to use whatever resource is applicable, so long as proper citation is provided.
 ==Conclusion==
 From this section, I appreciate the importance for giving proper credit to information and ideas that are not my own. This extends to everything that was not "from my own head", as Boris puts it.
 ;Next Steps
-:To Finish Unit 1 (Bioinfo Prep), and to work on Exploring Docker.
+:To Finish Unit 1 (Bioinfo Prep), and to work on "Exploring Docker".
 ==Notes & References==
 [1] [https://www.academicintegrity.utoronto.ca/smart-strategies/ Smart Strategies]<br>
 [2] [http://advice.writing.utoronto.ca/using-sources/how-not-to-plagiarize/ How Not to Plagiarize]<br>
 [3] [http://advice.writing.utoronto.ca/using-sources/paraphrase/ Paraphrasing & Summarizing]<br>
-[4] [http://advice.writing.utoronto.ca/using-sources/documentation/ Standard Documentation Formats]
+[4] [http://advice.writing.utoronto.ca/using-sources/documentation/ Standard Documentation Formats]<br>
+[5] [https://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example/5963610#5963610 StackOverflow Example]<br>
+[6] [https://github.com/bcb420-2020/ExampleStudent/wiki/ExampleStudent_SampleJournalEntry Sample Student Journal]
