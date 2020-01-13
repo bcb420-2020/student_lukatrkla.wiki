@@ -1,0 +1,33 @@
+__TOC__
+==Time-Management==
+{| class="wikitable"
+|-
+! Total Time
+! Estimated Time
+! Start Date
+! Date Completed
+|-
+| ?
+| 1
+| 13 JAN 2020
+| ?
+|-
+|}
+<!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
+==Data Backup Best Practice==
+;Objectives
+*To understand the significance of backing up data, and to develop and implement a sensible strategy for backing up cet data.
+;Tasks
+*Search online for a strategy that works best for me in storing data/data recovery.
+*Implement this data-handling strategy.
+*Demonstrate to myself that this system is capable of data recovery.
+==Progress==
+*I began with surveying the google search provided in the text<sup>[1]</sup>. This lead me to a PC MAG article titled 'The Beginner's Guide to PC Backup'<sup>[2]</sup>. Within this article was the suggestion of storing a system image to copy a, as well as a backup external hard-drive.
+* I produced an external hard-drive with a system image to copy. 
+==Conclusion==
+What was essential here is not only to develop new techniques in storing our data, but also to 
+;Next Steps
+:INSERT NEXT STEP
+==Notes & References==
+[1] [https://www.google.ca/search?q=backup+options&num=20&tbs=qdr:y Data Backup Google Search]<br>
+[2] [https://www.pcmag.com/article/250364/the-beginners-guide-to-pc-backup The Beginner's Guide to PC Backup]<br>
