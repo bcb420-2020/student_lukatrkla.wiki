@@ -11,6 +11,7 @@ __TOC__
 * '''Email:''' [mailto:luka.trkla@mail.utoronto.ca luka.trkla@mail.utoronto.ca]
 
 ==Journal Entries==
+* '''Entry #4''' - [[ Netiquette | https://github.com/bcb420-2020/student_lukatrkla/wiki/Netiquette]]
 * '''Entry #3''' - [[ Data Backup Best Practice | https://github.com/bcb420-2020/student_lukatrkla/wiki/Data-Backup-Best-Practice]]
 * '''Entry #2''' - [[ Exploring Docker | https://github.com/bcb420-2020/student_lukatrkla/wiki/Exploring-Docker]]
 * '''Entry #1''' - [[ Plagiarism & Academic Integrity | https://github.com/bcb420-2020/student_lukatrkla/wiki/Plagiarism-&-Academic-Integrity]]
