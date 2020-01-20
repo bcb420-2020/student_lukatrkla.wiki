@@ -7,10 +7,10 @@ __TOC__
 ! Start Date
 ! Date Completed
 |-
-| ?
+| 1
 | 1
 | 13 JAN 2020
-| ?
+| 19 JAN 2020
 |-
 |}
 <!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
@@ -18,16 +18,18 @@ __TOC__
 ;Objectives
 *To understand the significance of backing up data, and to develop and implement a sensible strategy for backing up cet data.
 ;Tasks
+*Make backup for my personal hard-drive.
 *Search online for a strategy that works best for me in storing data/data recovery.
 *Implement this data-handling strategy.
 *Demonstrate to myself that this system is capable of data recovery.
 ==Progress==
 *I began with surveying the google search provided in the text<sup>[1]</sup>. This lead me to a PC MAG article titled 'The Beginner's Guide to PC Backup'<sup>[2]</sup>. Within this article was the suggestion of storing a system image to copy a, as well as a backup external hard-drive.
-* I produced an external hard-drive with a system image to copy. 
+* I produced an external hard-drive with a system image to copy.
+* I deleted a random file on my computer, and was able to retrieve the file from my backup drive.
 ==Conclusion==
-What was essential here is not only to develop new techniques in storing our data, but also to 
+What was essential here is not only to develop new techniques in storing our data, but also to build a tailored storage system that will, and to understand that data loss is inevitable unless redundancies are built in.
 ;Next Steps
-:INSERT NEXT STEP
+:Netiquette
 ==Notes & References==
 [1] [https://www.google.ca/search?q=backup+options&num=20&tbs=qdr:y Data Backup Google Search]<br>
 [2] [https://www.pcmag.com/article/250364/the-beginners-guide-to-pc-backup The Beginner's Guide to PC Backup]<br>
