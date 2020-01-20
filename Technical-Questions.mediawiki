@@ -1,0 +1,35 @@
+__TOC__
+==Time-Management==
+{| class="wikitable"
+|-
+! Total Time
+! Estimated Time
+! Start Date
+! Date Completed
+|-
+| ?
+| 1
+| 19 JAN 2020
+| ?
+|-
+|}
+<!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
+==Technical Questions==
+;Objectives
+*To develop good strategies when asking technical questions and understand why Minimal Working Examples (MWE's) are important when asking/addressing these questions
+;Tasks
+*Read Chapter 8 Technical Questions
+*Finish Chapter 8 Task 7:
+**Study 'the R Help Mailing list posting guide'<sup>[1]</sup>
+**Study 'How to create a Minimal, Complete, and Verifiable example'<sup>[2]</sup>
+**Study 'How to Ask Questions the Smart Way for the technical minded'<sup>[3]</sup>
+==Progress==
+
+==Conclusion==
+
+;Next Steps
+:INSERT NEXT STEP
+==Notes & References==
+[1] [https://www.r-project.org/posting-guide.html the R Help Mailing list posting guide]<br>
+[2] [https://stackoverflow.com/help/minimal-reproducible-example How to create a Minimal, Complete, and Verifiable example]<br>
+[3] [http://www.catb.org/~esr/faqs/smart-questions.html How to Ask Questions the Smart Way for the technical minded]<br>
