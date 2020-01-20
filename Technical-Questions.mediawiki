@@ -7,28 +7,31 @@ __TOC__
 ! Start Date
 ! Date Completed
 |-
-| ?
+| 1
 | 1
 | 19 JAN 2020
-| ?
+| 19 JAN 2020
 |-
 |}
 <!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
 ==Technical Questions==
 ;Objectives
-*To develop good strategies when asking technical questions and understand why Minimal Working Examples (MWE's) are important when asking/addressing these questions
+*To develop good strategies when asking technical questions, and to understand why Minimal Working Examples (MWE's) are important when asking/addressing these questions.
 ;Tasks
 *Read Chapter 8 Technical Questions
 *Finish Chapter 8 Task 7:
-**Study 'the R Help Mailing list posting guide'<sup>[1]</sup>
-**Study 'How to create a Minimal, Complete, and Verifiable example'<sup>[2]</sup>
-**Study 'How to Ask Questions the Smart Way for the technical minded'<sup>[3]</sup>
+**Study Article 1:'the R Help Mailing list posting guide'<sup>[1]</sup>
+**Study Article 2:'How to create a Minimal, Complete, and Verifiable example'<sup>[2]</sup>
+**Study Article 3:'How to Ask Questions the Smart Way for the technical minded'<sup>[3]</sup>
 ==Progress==
-
+*I've completed reading the above chapter, and the 3 articles.
+*Article 1 is a fairly thorough posting guide for R. It offers insights into common posting mistakes, handling posting about bugs in your code, and stresses the importance of 'doing your homework' before posting a question.
+*Article 2 explains the importance on producing example questions that are minimal in how much code you use, complete in that they offer all the necessary information so others may reproduce it, and that they are reproducible.
+*Article 3 offers general information on how to go about finding an answer you might need, and how you might need to ask it in a smart way, should you need to post the question.
 ==Conclusion==
-
+From this section, I learned about common practices that allow for answering technical questions; how I could find the answers that I might be looking for, how to ask these questions, how to offer an example that is thorough, reproducible, and minimal, and why asking MWE's are important for clarity.
 ;Next Steps
-:INSERT NEXT STEP
+:Information Sources for Bioinformatics
 ==Notes & References==
 [1] [https://www.r-project.org/posting-guide.html the R Help Mailing list posting guide]<br>
 [2] [https://stackoverflow.com/help/minimal-reproducible-example How to create a Minimal, Complete, and Verifiable example]<br>
