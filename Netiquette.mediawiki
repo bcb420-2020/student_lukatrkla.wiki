@@ -1,0 +1,34 @@
+__TOC__
+==Time-Management==
+{| class="wikitable"
+|-
+! Total Time
+! Estimated Time
+! Start Date
+! Date Completed
+|-
+| ?
+| 1
+| 19 JAN 2020
+| ?
+|-
+|}
+<!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
+==Netiquette==
+;Objectives
+*To familiarize ourselves with commonly upheld conventions when communicating across a network.
+;Tasks
+*Read through the Netiquette chapter<sup>[1]</sup>
+*Answer the 3 self-evaluation questions found in the above chapter.
+==Progress==
+*I read through the Netiquette chapter, making note of tactics that help with communication. For example, don't use screenshots when trying to diagnose a problem with people across a network.
+*I answered the 3 self-evaluation questions and these are my answers.
+**'''Question 1''': Bad, you shouldn't use screenshots when 
+**'''Question 2''': 
+**'''Question 3''': 
+==Conclusion==
+
+;Next Steps
+:INSERT NEXT STEP
+==Notes & References==
+[1] [https://bcb420-2020.github.io/General_course_prep/netiquette-network-etiquette.html]<br>
