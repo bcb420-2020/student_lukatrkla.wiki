@@ -7,10 +7,10 @@ __TOC__
 ! Start Date
 ! Date Completed
 |-
-| ?
+| 1
 | 1
 | 19 JAN 2020
-| ?
+| 19 JAN 2020
 |-
 |}
 <!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
@@ -23,12 +23,12 @@ __TOC__
 ==Progress==
 *I read through the Netiquette chapter, making note of tactics that help with communication. For example, don't use screenshots when trying to diagnose a problem with people across a network.
 *I answered the 3 self-evaluation questions and these are my answers.
-**'''Question 1''': Bad, you shouldn't use screenshots when 
-**'''Question 2''': 
-**'''Question 3''': 
+**'''Question 1''': Bad, you shouldn't use screenshots when communicating on a mailing list, as was done in this example.
+**'''Question 2''': Bad, you shouldn't hijack a thread, as was done in this example.
+**'''Question 3''': Good, it is not required to address someone by name in a thread, as was done in this example.
 ==Conclusion==
-
+*From this section, I understand and appreciate the conventions and rules that streamline communication across a network. I also will adopt these principles when communicating within the course, and hopefully use these principles in day-to-day life to act professionally.
 ;Next Steps
-:INSERT NEXT STEP
+:Technical Questions
 ==Notes & References==
 [1] [https://bcb420-2020.github.io/General_course_prep/netiquette-network-etiquette.html]<br>
