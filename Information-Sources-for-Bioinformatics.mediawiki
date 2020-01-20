@@ -1,0 +1,32 @@
+__TOC__
+==Time-Management==
+{| class="wikitable"
+|-
+! Total Time
+! Estimated Time
+! Start Date
+! Date Completed
+|-
+| ?
+| 2
+| 19 JAN 2020
+| ?
+|-
+|}
+<!-- Table Format derived from https://en.wikipedia.org/wiki/Help:Table -->
+==Information Sources for Bioinformatics==
+;Objectives
+*To familiarize ourselves with pivotal information sources for work on bioinformatics.
+;Tasks
+*Read Chapter 9 Information Sources for Bioinformatics
+*Read 'the introductory notes on bioinformatics concepts'<sup>[1]</sup>
+*Read 'introductory notes on information sources for bioinformatics.'<sup>[2]</sup>
+==Progress==
+
+==Conclusion==
+
+;Next Steps
+:INSERT NEXT STEP
+==Notes & References==
+[1] [https://bcb420-2020.github.io/General_course_prep/boris_docs/FND-BIN-Concepts.pdf the introductory notes on bioinformatics concepts]<br>
+[1] [https://bcb420-2020.github.io/General_course_prep/boris_docs/FND-BIN-Concepts.pdf the introductory notes on bioinformatics concepts]<br>
