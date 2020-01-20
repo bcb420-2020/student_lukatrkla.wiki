@@ -27,7 +27,7 @@ __TOC__
 * I produced an external hard-drive with a system image to copy.
 * I deleted a random file on my computer, and was able to retrieve the file from my backup drive.
 ==Conclusion==
-What was essential here is not only to develop new techniques in storing our data, but also to build a tailored storage system that will, and to understand that data loss is inevitable unless redundancies are built in.
+What was essential here is not only to develop new techniques in storing our data, but to implement this system and to understand that data loss is inevitable unless redundancies are built in.
 ;Next Steps
 :Netiquette
 ==Notes & References==
